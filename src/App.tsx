@@ -1,39 +1,22 @@
-import { About } from './sections/About';
-import { Contact } from './sections/Contact';
-import { Experience } from './sections/Experience';
-import { Hero } from './sections/Hero';
-import { Intro } from './sections/Intro';
-import { Projects } from './sections/Projects';
-import { Services } from './sections/Services';
-import { Skills } from './sections/Skills';
+import { Route, Routes } from 'react-router-dom';
+import { Layout } from './components/Layout';
+import { Home } from './pages/Home';
+import { AboutPage } from './pages/About';
+import { WorkPage } from './pages/Work';
+import { ServicesPage } from './pages/Services';
+import { ContactPage } from './pages/Contact';
 
 function App() {
   return (
-    <div className="app-shell">
-      <header className="topbar">
-        <div className="brand">Oliver Simiyu</div>
-        <nav>
-          <a href="#intro">Intro</a>
-          <a href="#services">Services</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
-      <main>
-        <Hero />
-        <Intro />
-        <About />
-        <Skills />
-        <Experience />
-        <Services />
-        <Projects />
-        <Contact />
-      </main>
-      <footer className="footer">
-        <span>Designed and built by Oliver.</span>
-      </footer>
-    </div>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<AboutPage />} />
+        <Route path="/work" element={<WorkPage />} />
+        <Route path="/services" element={<ServicesPage />} />
+        <Route path="/contact" element={<ContactPage />} />
+      </Route>
+    </Routes>
   );
 }
 

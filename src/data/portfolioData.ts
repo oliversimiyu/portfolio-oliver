@@ -1,3 +1,6 @@
+export const contactEmail = 'oliversimiyu31@gmail.com';
+export const contactPhone = '071050018';
+
 export const heroData = {
   eyebrow: 'Full Stack Software Engineer',
   title: 'Hi, I’m Oliver Simiyu 👋',
