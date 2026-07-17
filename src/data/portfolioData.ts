@@ -46,11 +46,11 @@ export const skillGroups = [
   },
   {
     title: 'Backend Development',
-    items: ['Laravel', 'Django', 'Django REST Framework', 'REST APIs', 'JWT Authentication', 'OAuth', 'API Development', 'Authentication Systems', 'Queue Systems', 'Background Jobs', 'Payment Integrations', 'Email Services'],
+    items: ['Laravel', 'Django', 'Django REST Framework', 'REST APIs', 'Microservices', 'API Gateways', 'JWT Authentication', 'OAuth', 'API Development', 'Authentication Systems', 'Queue Systems', 'Background Jobs', 'Payment Integrations', 'Email Services'],
   },
   {
     title: 'Frontend Development',
-    items: ['React', 'TypeScript', 'Vite', 'HTML5', 'CSS3', 'Bootstrap', 'Tailwind CSS', 'Responsive Design', 'Modern UI Development'],
+    items: ['React', 'Vue', 'TypeScript', 'Vite', 'HTML5', 'CSS3', 'Bootstrap', 'Tailwind CSS', 'Responsive Design', 'Modern UI Development'],
   },
   {
     title: 'Mobile App Development',
@@ -77,7 +77,7 @@ export const services = [
   },
   {
     title: 'Web Application Development',
-    description: 'Building scalable and maintainable web applications using Laravel, Django, and React.',
+    description: 'Building scalable and maintainable web applications using Laravel, Django, React, and Vue.',
   },
   {
     title: 'Mobile App Development',
@@ -86,6 +86,10 @@ export const services = [
   {
     title: 'REST API Development',
     description: 'Designing secure, high-performance REST APIs with authentication, validation, and documentation.',
+  },
+  {
+    title: 'Microservices Architecture',
+    description: 'Designing and building microservices-based systems with independent, containerized services, API gateways, and reliable service-to-service communication.',
   },
   {
     title: 'DevOps & Deployment',
