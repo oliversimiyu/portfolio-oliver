@@ -34,6 +34,11 @@ body,
   min-height: 100%;
 }
 
+html,
+body {
+  overflow-x: hidden;
+}
+
 body {
   margin: 0;
   background: radial-gradient(circle at top, rgba(84, 255, 142, 0.12), transparent 26%),
@@ -321,6 +326,9 @@ a {
   font-size: 0.78rem;
   color: var(--text-muted);
   font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .window-body {
@@ -336,7 +344,11 @@ a {
   display: flex;
   gap: 10px;
   color: var(--text-dim);
-  white-space: nowrap;
+}
+
+.window-line > span:last-child {
+  white-space: pre-wrap;
+  word-break: break-word;
 }
 
 .window-line .ln {
@@ -601,6 +613,7 @@ a {
   font-size: 0.92rem;
   font-weight: 600;
   transition: color 0.2s ease;
+  overflow-wrap: anywhere;
 }
 
 .contact-detail-link:hover,
@@ -655,6 +668,7 @@ a {
 
 .form-row input,
 .form-row textarea {
+  width: 100%;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -751,6 +765,8 @@ a {
   font-size: 0.92rem;
   transition: color 0.2s ease;
   width: fit-content;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .footer-nav a:hover,
@@ -826,5 +842,56 @@ a {
 
   .window-line {
     font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    padding: 0 16px 32px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    margin: 0 -16px 16px;
+  }
+
+  .skill-grid,
+  .project-grid,
+  .card-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card,
+  .service-card,
+  .experience-card,
+  .about-card,
+  .skill-group {
+    padding: 20px;
+  }
+
+  .hero-visual {
+    min-height: 280px;
+  }
+
+  .window-body {
+    padding: 18px 16px;
+    font-size: 0.76rem;
+  }
+
+  .hero-tags {
+    padding: 14px 16px 18px;
+  }
+
+  .contact-block {
+    padding: 22px;
+  }
+
+  .contact-form {
+    padding: 20px;
+  }
+
+  .footer-grid {
+    padding-bottom: 24px;
   }
 }
