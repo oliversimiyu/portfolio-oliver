@@ -53,6 +53,10 @@ export const skillGroups = [
     items: ['React', 'TypeScript', 'Vite', 'HTML5', 'CSS3', 'Bootstrap', 'Tailwind CSS', 'Responsive Design', 'Modern UI Development'],
   },
   {
+    title: 'Mobile App Development',
+    items: ['Flutter', 'Dart', 'React Native', 'Cross-Platform Development', 'Mobile UI Design', 'App Store Deployment'],
+  },
+  {
     title: 'DevOps',
     items: ['Docker', 'Kubernetes', 'CI/CD', 'GitHub Actions', 'Nginx', 'Apache', 'Linux', 'Ubuntu Server', 'AlmaLinux', 'CyberPanel', 'Plesk', 'cPanel'],
   },
@@ -68,8 +72,16 @@ export const skillGroups = [
 
 export const services = [
   {
+    title: 'Software Development',
+    description: 'Designing and building custom full stack software solutions end-to-end, from architecture and backend logic to polished user interfaces.',
+  },
+  {
     title: 'Web Application Development',
     description: 'Building scalable and maintainable web applications using Laravel, Django, and React.',
+  },
+  {
+    title: 'Mobile App Development',
+    description: 'Building cross-platform mobile apps with Flutter and React Native, sharing logic with existing backend APIs for a consistent experience across web and mobile.',
   },
   {
     title: 'REST API Development',
