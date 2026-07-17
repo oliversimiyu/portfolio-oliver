@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Footer } from './Footer';
 
@@ -21,6 +21,13 @@ function ScrollToTop() {
 }
 
 export function Layout() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [pathname]);
+
   return (
     <div className="app-shell">
       <ScrollToTop />
@@ -28,7 +35,19 @@ export function Layout() {
         <NavLink to="/" className="brand" end>
           Oliver Simiyu
         </NavLink>
-        <nav>
+        <button
+          type="button"
+          className={menuOpen ? 'nav-toggle nav-toggle-open' : 'nav-toggle'}
+          aria-expanded={menuOpen}
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+        <nav id="primary-nav" className={menuOpen ? 'nav-open' : ''}>
           {navItems.map((item) => (
             <NavLink
               key={item.to}
