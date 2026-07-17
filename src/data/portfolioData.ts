@@ -1,5 +1,5 @@
 export const contactEmail = 'oliversimiyu31@gmail.com';
-export const contactPhone = '071050018';
+export const contactPhone = '0710500108';
 
 export const heroData = {
   eyebrow: 'Full Stack Software Engineer',
