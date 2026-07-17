@@ -42,11 +42,11 @@ export const aboutData = {
 export const skillGroups = [
   {
     title: 'Programming Languages',
-    items: ['Python', 'PHP', 'JavaScript', 'TypeScript', 'Java', 'C++', 'SQL', 'HTML5', 'CSS3'],
+    items: ['Python', 'PHP', 'JavaScript', 'TypeScript', 'Java', 'C#', 'C++', 'SQL', 'HTML5', 'CSS3'],
   },
   {
     title: 'Backend Development',
-    items: ['Laravel', 'Django', 'Django REST Framework', 'REST APIs', 'Microservices', 'API Gateways', 'JWT Authentication', 'OAuth', 'API Development', 'Authentication Systems', 'Queue Systems', 'Background Jobs', 'Payment Integrations', 'Email Services'],
+    items: ['Laravel', 'Django', 'Django REST Framework', 'Node.js', 'Spring Boot', '.NET', 'REST APIs', 'Microservices', 'API Gateways', 'JWT Authentication', 'OAuth', 'API Development', 'Authentication Systems', 'Queue Systems', 'Background Jobs', 'Payment Integrations', 'Email Services'],
   },
   {
     title: 'Frontend Development',
